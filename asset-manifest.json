@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/imposter-game/static/css/main.e6c13ad2.css",
+    "main.js": "/imposter-game/static/js/main.a8f652d0.js",
+    "static/js/453.96da2b73.chunk.js": "/imposter-game/static/js/453.96da2b73.chunk.js",
+    "index.html": "/imposter-game/index.html",
+    "main.e6c13ad2.css.map": "/imposter-game/static/css/main.e6c13ad2.css.map",
+    "main.a8f652d0.js.map": "/imposter-game/static/js/main.a8f652d0.js.map",
+    "453.96da2b73.chunk.js.map": "/imposter-game/static/js/453.96da2b73.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a8f652d0.js"
+  ]
+}
